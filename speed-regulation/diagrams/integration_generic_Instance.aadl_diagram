@@ -1,0 +1,942 @@
+<?xml version="1.0" encoding="ASCII"?>
+<diagram:Diagram xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:diagram="http://osate.org/diagram" formatVersion="7">
+  <element uuid="e3679375-5c41-446f-ac34-e0efd01c9ce7" manual="true">
+    <element uuid="35c8823e-520a-40f9-b6b1-95d048831f2e" manual="true">
+      <element uuid="a8a6b82a-e13d-48ae-8d73-c6d6dc79a0f2" manual="true" dockArea="left">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>feature_instance</seg>
+          <seg>cmd</seg>
+        </bo>
+        <position y="38.0"/>
+      </element>
+      <element uuid="4139355e-38ed-4013-9d84-8b5fd0e9c009" manual="true">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>flow_specification_instance</seg>
+          <seg>f0</seg>
+        </bo>
+        <position x="124.34765243530273" y="70.0"/>
+      </element>
+      <bo>
+        <seg>org.osate.ge.diagrams.instance</seg>
+        <seg>component_instance</seg>
+        <seg>acceleration</seg>
+      </bo>
+      <position x="4029.630126953125" y="419.0"/>
+      <size width="215.7005157470703" height="90.0"/>
+    </element>
+    <element uuid="938d064b-af6e-421d-a4ee-24e3fff68d35" manual="true">
+      <element uuid="270fa60c-86f7-4ed9-807e-102a10b18087" manual="true" dockArea="left">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>feature_instance</seg>
+          <seg>cmd</seg>
+        </bo>
+        <position y="38.0"/>
+      </element>
+      <element uuid="cbbff093-e509-4691-ba6c-924572ac3a98" manual="true">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>flow_specification_instance</seg>
+          <seg>f0</seg>
+        </bo>
+        <position x="124.34765243530273" y="70.0"/>
+      </element>
+      <bo>
+        <seg>org.osate.ge.diagrams.instance</seg>
+        <seg>component_instance</seg>
+        <seg>brake</seg>
+      </bo>
+      <position x="4029.630126953125" y="529.0"/>
+      <size width="177.1302032470703" height="90.0"/>
+    </element>
+    <element uuid="c79c3db6-34c2-4a3b-9253-2c9056fc1328" manual="true">
+      <element uuid="a8a3b4b1-5b8d-4740-8b34-a5273e933c18" manual="true" dockArea="left">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>feature_instance</seg>
+          <seg>current_speed</seg>
+        </bo>
+        <position y="38.0"/>
+      </element>
+      <element uuid="ca1ee6b8-8b57-4f34-882f-05c06b7c654b" manual="true" dockArea="right">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>feature_instance</seg>
+          <seg>emergency_detected</seg>
+        </bo>
+        <position x="603.1458282470703" y="38.0"/>
+      </element>
+      <element uuid="e16f5dc7-79ec-44cd-b441-a9ef8c61448e" manual="true" dockArea="left">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>feature_instance</seg>
+          <seg>obstacle_distance</seg>
+        </bo>
+        <position y="88.0"/>
+      </element>
+      <element uuid="a7cc4b2f-b839-4d67-bbd6-bc5fb056dc49" manual="true">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>flow_specification_instance</seg>
+          <seg>f0</seg>
+        </bo>
+      </element>
+      <element uuid="f84821cd-cf27-4745-a527-790996c7a938" manual="true">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>flow_specification_instance</seg>
+          <seg>f1</seg>
+        </bo>
+        <bendpoints>
+          <point x="2908.184814453125" y="378.0"/>
+          <point x="2908.184814453125" y="328.0"/>
+        </bendpoints>
+      </element>
+      <bo>
+        <seg>org.osate.ge.diagrams.instance</seg>
+        <seg>component_instance</seg>
+        <seg>emergency_detection</seg>
+      </bo>
+      <position x="2480.243408203125" y="258.0"/>
+      <size width="756.3502502441406" height="140.0"/>
+    </element>
+    <element uuid="e98f3daf-8d02-405b-aa96-915b75d2e535" manual="true">
+      <element uuid="00f766e4-2fc0-4df9-bc28-2fb4ae511379" manual="true" dockArea="right">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>feature_instance</seg>
+          <seg>position</seg>
+        </bo>
+        <position x="153.62499618530273" y="38.0"/>
+      </element>
+      <element uuid="739b2698-9fe2-4769-aadf-230ee8b14bb9" manual="true">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>flow_specification_instance</seg>
+          <seg>f0</seg>
+        </bo>
+        <position x="76.81249618530273" y="70.0"/>
+      </element>
+      <bo>
+        <seg>org.osate.ge.diagrams.instance</seg>
+        <seg>component_instance</seg>
+        <seg>gps1</seg>
+      </bo>
+      <position x="1499.6613998413086" y="500.0"/>
+      <size width="218.43749237060547" height="90.0"/>
+    </element>
+    <element uuid="95ddc0c0-b6a9-44d9-ad57-008568b9981c" manual="true">
+      <element uuid="60ae59ba-cb03-445e-9b08-667d52aa9056" manual="true" dockArea="right">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>feature_instance</seg>
+          <seg>position</seg>
+        </bo>
+        <position x="153.62499618530273" y="38.0"/>
+      </element>
+      <element uuid="ab0387a8-5e63-4fa1-a02c-5c5d7cea6087" manual="true">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>flow_specification_instance</seg>
+          <seg>f0</seg>
+        </bo>
+        <position x="76.81249618530273" y="70.0"/>
+      </element>
+      <bo>
+        <seg>org.osate.ge.diagrams.instance</seg>
+        <seg>component_instance</seg>
+        <seg>gps2</seg>
+      </bo>
+      <position x="1499.6613998413086" y="610.0"/>
+      <size width="218.43749237060547" height="90.0"/>
+    </element>
+    <element uuid="3c64a341-e581-462f-8567-9f13e7452b2c" manual="true">
+      <element uuid="de0f0e1a-9466-4209-add2-8789e01d716f" manual="true" dockArea="right">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>feature_instance</seg>
+          <seg>obstacle_detected</seg>
+        </bo>
+        <position x="400.11197662353516" y="38.0"/>
+      </element>
+      <element uuid="9bad5960-725c-4cfc-b1ab-204011f3c6e5" manual="true" dockArea="left">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>feature_instance</seg>
+          <seg>picture</seg>
+        </bo>
+        <position y="38.0"/>
+      </element>
+      <element uuid="356cd090-1e48-44d3-a152-0dbef5595f25" manual="true">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>flow_specification_instance</seg>
+          <seg>f0</seg>
+        </bo>
+      </element>
+      <bo>
+        <seg>org.osate.ge.diagrams.instance</seg>
+        <seg>component_instance</seg>
+        <seg>image_acquisition</seg>
+      </bo>
+      <position x="530.0143280029297" y="38.0"/>
+      <size width="534.3059844970703" height="90.0"/>
+    </element>
+    <element uuid="24250c09-af84-410e-8b76-c5884f5d4271" manual="true">
+      <element uuid="e7c5187b-f801-4123-9e04-4d2051f8ea02" manual="true" dockArea="right">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>feature_instance</seg>
+          <seg>speed</seg>
+        </bo>
+        <position x="187.63932037353516" y="38.0"/>
+      </element>
+      <element uuid="5ba54983-f4ae-44db-80de-89abedabbc90" manual="true">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>flow_specification_instance</seg>
+          <seg>f0</seg>
+        </bo>
+        <position x="64.27994537353516" y="70.0"/>
+      </element>
+      <bo>
+        <seg>org.osate.ge.diagrams.instance</seg>
+        <seg>component_instance</seg>
+        <seg>laser_sensor</seg>
+      </bo>
+      <position x="896.9075622558594" y="368.0"/>
+      <size width="239.9192657470703" height="90.0"/>
+    </element>
+    <element uuid="11fa86ff-816e-42c0-b80c-d917309f73d9" manual="true">
+      <element uuid="e6356a37-319a-4763-866a-b7e20ff08586" manual="true" dockArea="right">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>feature_instance</seg>
+          <seg>picture</seg>
+        </bo>
+        <position x="224.07811737060547" y="38.0"/>
+      </element>
+      <element uuid="b7014241-e6d2-454a-8723-6e36e856e137" manual="true">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>flow_specification_instance</seg>
+          <seg>f0</seg>
+        </bo>
+        <position x="70.86197662353516" y="70.0"/>
+      </element>
+      <bo>
+        <seg>org.osate.ge.diagrams.instance</seg>
+        <seg>component_instance</seg>
+        <seg>obstacle_camera</seg>
+      </bo>
+      <position x="154.56773376464844" y="38.0"/>
+      <size width="282.9400939941406" height="90.0"/>
+    </element>
+    <element uuid="81adef28-5632-42ef-8437-f20d58e8dff9" manual="true">
+      <element uuid="77e4fbda-03dc-4455-a645-e8496b2d02e6" manual="true" dockArea="left">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>feature_instance</seg>
+          <seg>camera</seg>
+        </bo>
+        <position y="38.0"/>
+      </element>
+      <element uuid="c179293e-0d2c-4935-878e-0ebc8a73438a" manual="true" dockArea="right">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>feature_instance</seg>
+          <seg>obstacle_detected</seg>
+        </bo>
+        <position x="427.0781021118164" y="38.0"/>
+      </element>
+      <element uuid="8c820d65-4f56-4c2d-b120-866ee4f59934" manual="true" dockArea="left">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>feature_instance</seg>
+          <seg>radar</seg>
+        </bo>
+        <position y="88.0"/>
+      </element>
+      <element uuid="fc2df3eb-83e2-493b-bf9a-8f46dbd78eff" manual="true">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>flow_specification_instance</seg>
+          <seg>f0</seg>
+        </bo>
+      </element>
+      <element uuid="e349487c-a4c4-4968-bc5f-715d94ae9e6e" manual="true">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>flow_specification_instance</seg>
+          <seg>f1</seg>
+        </bo>
+        <bendpoints>
+          <point x="1427.7109375" y="158.0"/>
+          <point x="1427.7109375" y="108.0"/>
+        </bendpoints>
+      </element>
+      <bo>
+        <seg>org.osate.ge.diagrams.instance</seg>
+        <seg>component_instance</seg>
+        <seg>obstacle_detection</seg>
+      </bo>
+      <position x="1156.8267822265625" y="38.0"/>
+      <size width="561.2721099853516" height="140.0"/>
+    </element>
+    <element uuid="334b12ba-36ea-49f3-b3ca-57e84e767853" manual="true">
+      <element uuid="39fbafac-46ba-4133-bd29-3acea9cbf29a" manual="true" dockArea="left">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>feature_instance</seg>
+          <seg>current_speed</seg>
+        </bo>
+        <position y="38.0"/>
+      </element>
+      <element uuid="2e73285c-13f4-4609-b5fd-44c15c45b0bc" manual="true" dockArea="left">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>feature_instance</seg>
+          <seg>obstacle_detected</seg>
+        </bo>
+        <position y="88.0"/>
+      </element>
+      <element uuid="cc3fd44a-4fc3-4acd-8e5a-e68e2d8e778c" manual="true" dockArea="right">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>feature_instance</seg>
+          <seg>obstacle_distance</seg>
+        </bo>
+        <position x="570.7760238647461" y="38.0"/>
+      </element>
+      <element uuid="da261317-60b7-42da-8799-59b03e371e31" manual="true">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>flow_specification_instance</seg>
+          <seg>f0</seg>
+        </bo>
+      </element>
+      <element uuid="51e39370-4bc1-468b-a2e2-09db47e1a307" manual="true">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>flow_specification_instance</seg>
+          <seg>f1</seg>
+        </bo>
+        <bendpoints>
+          <point x="2172.680908203125" y="459.0"/>
+          <point x="2172.680908203125" y="409.0"/>
+        </bendpoints>
+      </element>
+      <bo>
+        <seg>org.osate.ge.diagrams.instance</seg>
+        <seg>component_instance</seg>
+        <seg>obstacle_distance_evaluation</seg>
+      </bo>
+      <position x="1758.098876953125" y="339.0"/>
+      <size width="702.1445159912109" height="140.0"/>
+    </element>
+    <element uuid="4db10260-3027-402c-929d-6e2e1d8aa16b" manual="true">
+      <element uuid="1caf7055-0880-47f9-8838-6f540633cd47" manual="true" dockArea="right">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>feature_instance</seg>
+          <seg>distance_estimate</seg>
+        </bo>
+        <position x="291.67188262939453" y="38.0"/>
+      </element>
+      <element uuid="a195f5a2-2abf-4e0f-a542-afdffe45072d" manual="true">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>flow_specification_instance</seg>
+          <seg>f0</seg>
+        </bo>
+        <position x="145.83594512939453" y="70.0"/>
+      </element>
+      <bo>
+        <seg>org.osate.ge.diagrams.instance</seg>
+        <seg>component_instance</seg>
+        <seg>obstacle_radar</seg>
+      </bo>
+      <position x="12.0" y="148.0"/>
+      <size width="425.50782775878906" height="90.0"/>
+    </element>
+    <element uuid="e9d8905d-1142-4a0d-aecb-b72c5d644f4d" manual="true">
+      <element uuid="03551299-a36d-4f5f-b835-d237961045cc" manual="true" dockArea="right">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>feature_instance</seg>
+          <seg>position</seg>
+        </bo>
+        <position x="327.1822853088379" y="38.0"/>
+      </element>
+      <element uuid="fa308bde-8f04-4f9a-8e49-5dd2f511e121" manual="true" dockArea="left">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>feature_instance</seg>
+          <seg>position1</seg>
+        </bo>
+        <position y="38.0"/>
+      </element>
+      <element uuid="861009fb-bc52-4b63-9a9d-49fc4850d169" manual="true" dockArea="left">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>feature_instance</seg>
+          <seg>position2</seg>
+        </bo>
+        <position y="88.0"/>
+      </element>
+      <element uuid="76b52d90-f2d6-4dee-8d47-45b77f4ee7fb" manual="true">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>flow_specification_instance</seg>
+          <seg>f0</seg>
+        </bo>
+      </element>
+      <element uuid="75a6f5a0-06f3-4398-8994-80e2d7c3b5c5" manual="true">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>flow_specification_instance</seg>
+          <seg>f1</seg>
+        </bo>
+        <bendpoints>
+          <point x="2093.368896484375" y="620.0"/>
+          <point x="2093.368896484375" y="570.0"/>
+        </bendpoints>
+      </element>
+      <bo>
+        <seg>org.osate.ge.diagrams.instance</seg>
+        <seg>component_instance</seg>
+        <seg>position_voter</seg>
+      </bo>
+      <position x="1861.4821217854817" y="500.0"/>
+      <size width="391.9947814941406" height="140.0"/>
+    </element>
+    <element uuid="04b000ac-2b31-4ff4-b980-0cc144ce7493" manual="true">
+      <element uuid="e06f7f1d-6bb5-413b-b0a6-7a0058fd00a9" manual="true" dockArea="right">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>feature_instance</seg>
+          <seg>obstacle_detected</seg>
+        </bo>
+        <position x="545.1250076293945" y="38.0"/>
+      </element>
+      <element uuid="90683aa0-43d5-4a2e-b6bf-45ccda7e0948" manual="true" dockArea="left">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>feature_instance</seg>
+          <seg>obstacle_distance</seg>
+        </bo>
+        <position y="38.0"/>
+      </element>
+      <element uuid="50d8ea5e-8e9d-4c11-8b1d-58f71070ce6a" manual="true">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>flow_specification_instance</seg>
+          <seg>f0</seg>
+        </bo>
+      </element>
+      <bo>
+        <seg>org.osate.ge.diagrams.instance</seg>
+        <seg>component_instance</seg>
+        <seg>radar_acquisition</seg>
+      </bo>
+      <position x="457.5078125" y="148.0"/>
+      <size width="679.3190155029297" height="90.0"/>
+    </element>
+    <element uuid="db12ae6e-95af-405b-bc2f-6aa37e6b085e" manual="true">
+      <element uuid="6f7146d6-fb17-4cd3-bc0d-b2e15890f55f" manual="true" dockArea="right">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>feature_instance</seg>
+          <seg>cmd</seg>
+        </bo>
+        <position x="646.817699432373" y="88.0"/>
+      </element>
+      <element uuid="c60c1d11-6594-484c-891d-26f1688c1f8e" manual="true" dockArea="left">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>feature_instance</seg>
+          <seg>current_speed</seg>
+        </bo>
+        <position y="88.0"/>
+      </element>
+      <element uuid="0838c158-7ee2-4d09-8f1d-20b9a67d8934" manual="true" dockArea="left">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>feature_instance</seg>
+          <seg>emergency_detected</seg>
+        </bo>
+        <position y="38.0"/>
+      </element>
+      <element uuid="cf29ea97-cf00-4ff4-bc33-7c5b74ac5864" manual="true" dockArea="left">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>feature_instance</seg>
+          <seg>position</seg>
+        </bo>
+        <position y="138.0"/>
+      </element>
+      <element uuid="76464933-3df9-4270-b60d-3d6e2dab217c" manual="true" dockArea="left">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>feature_instance</seg>
+          <seg>threshold</seg>
+        </bo>
+        <position y="188.0"/>
+      </element>
+      <element uuid="a8b8a0e8-3639-48f2-93b5-917dcf91d266" manual="true">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>flow_specification_instance</seg>
+          <seg>f0</seg>
+        </bo>
+        <bendpoints>
+          <point x="3741.294189453125" y="539.0"/>
+          <point x="3741.294189453125" y="489.0"/>
+        </bendpoints>
+      </element>
+      <element uuid="228e03d7-86fc-49ed-b48b-650344d87032" manual="true">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>flow_specification_instance</seg>
+          <seg>f1</seg>
+        </bo>
+      </element>
+      <element uuid="b7a2b697-5345-4da1-9891-5bef2f4ec8b7" manual="true">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>flow_specification_instance</seg>
+          <seg>f2</seg>
+        </bo>
+        <bendpoints>
+          <point x="3741.294189453125" y="589.0"/>
+          <point x="3741.294189453125" y="489.0"/>
+        </bendpoints>
+      </element>
+      <element uuid="6f694c1f-c655-4226-b666-10326d1d4579" manual="true">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>flow_specification_instance</seg>
+          <seg>f3</seg>
+        </bo>
+        <bendpoints>
+          <point x="3741.294189453125" y="439.0"/>
+          <point x="3741.294189453125" y="489.0"/>
+        </bendpoints>
+      </element>
+      <bo>
+        <seg>org.osate.ge.diagrams.instance</seg>
+        <seg>component_instance</seg>
+        <seg>speed_controller</seg>
+      </bo>
+      <position x="3269.680987548828" y="369.0"/>
+      <size width="687.6002502441406" height="240.0"/>
+    </element>
+    <element uuid="68e5f4a7-7790-4899-affb-01f4f79c1dc2" manual="true">
+      <element uuid="184e8083-ddc2-44dc-8c2a-813a59e33f68" manual="true" dockArea="left">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>feature_instance</seg>
+          <seg>laser_sensor</seg>
+        </bo>
+        <position y="88.0"/>
+      </element>
+      <element uuid="4e14fcae-1a2f-469f-8d03-5c0fe037aeef" manual="true" dockArea="right">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>feature_instance</seg>
+          <seg>speed</seg>
+        </bo>
+        <position x="443.2760543823242" y="38.0"/>
+      </element>
+      <element uuid="1cb9ac64-ca45-4890-9e23-5b65421aeaeb" manual="true" dockArea="left">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>feature_instance</seg>
+          <seg>wheel_sensor</seg>
+        </bo>
+        <position y="38.0"/>
+      </element>
+      <element uuid="b5f13941-73d5-4721-8567-22d201241985" manual="true">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>flow_specification_instance</seg>
+          <seg>f0</seg>
+        </bo>
+      </element>
+      <element uuid="206b2908-7633-44a6-a2b3-02c9b85f3fd7" manual="true">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>flow_specification_instance</seg>
+          <seg>f1</seg>
+        </bo>
+        <bendpoints>
+          <point x="1497.689208984375" y="378.0"/>
+          <point x="1497.689208984375" y="328.0"/>
+        </bendpoints>
+      </element>
+      <bo>
+        <seg>org.osate.ge.diagrams.instance</seg>
+        <seg>component_instance</seg>
+        <seg>speed_estimate</seg>
+      </bo>
+      <position x="1178.7321523030598" y="258.0"/>
+      <size width="495.5559997558594" height="140.0"/>
+    </element>
+    <element uuid="23481efd-c36c-4501-8fc5-7843b9e6f443" manual="true">
+      <element uuid="d3699b68-6904-4cdc-8392-6b1114d822e7" manual="true" dockArea="left">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>feature_instance</seg>
+          <seg>current_speed</seg>
+        </bo>
+        <position y="88.0"/>
+      </element>
+      <element uuid="1ea0757a-d61b-4eb1-be19-beca5edc3a1a" manual="true" dockArea="left">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>feature_instance</seg>
+          <seg>position</seg>
+        </bo>
+        <position y="38.0"/>
+      </element>
+      <element uuid="b05c3451-835f-4775-b34d-b8fb916adc03" manual="true" dockArea="right">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>feature_instance</seg>
+          <seg>threshold</seg>
+        </bo>
+        <position x="464.29163360595703" y="38.0"/>
+      </element>
+      <element uuid="1acbe585-1c53-4393-9428-5a1fb06309be" manual="true">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>flow_specification_instance</seg>
+          <seg>f0</seg>
+        </bo>
+      </element>
+      <element uuid="19e656d8-0e8b-4b2c-a080-aaea66145530" manual="true">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>flow_specification_instance</seg>
+          <seg>f1</seg>
+        </bo>
+        <bendpoints>
+          <point x="2887.286376953125" y="701.0"/>
+          <point x="2887.286376953125" y="651.0"/>
+        </bendpoints>
+      </element>
+      <bo>
+        <seg>org.osate.ge.diagrams.instance</seg>
+        <seg>component_instance</seg>
+        <seg>speed_threshold_calculation</seg>
+      </bo>
+      <position x="2552.567637125651" y="581.0"/>
+      <size width="539.3775634765625" height="140.0"/>
+    </element>
+    <element uuid="bf01ded1-711f-4eb8-90e5-7f49c46b2f22" manual="true">
+      <element uuid="009d343c-91a3-4ce4-93ac-605bf1677e49" manual="true" dockArea="right">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>feature_instance</seg>
+          <seg>activate_warning</seg>
+        </bo>
+        <position x="626.8176879882812" y="38.0"/>
+      </element>
+      <element uuid="07824026-727e-45aa-a853-c9e7f3a20932" manual="true" dockArea="left">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>feature_instance</seg>
+          <seg>emergency_detected</seg>
+        </bo>
+        <position y="38.0"/>
+      </element>
+      <element uuid="7b840ffa-1c67-4df4-9e37-da3fd989f7c5" manual="true">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>flow_specification_instance</seg>
+          <seg>f0</seg>
+        </bo>
+      </element>
+      <bo>
+        <seg>org.osate.ge.diagrams.instance</seg>
+        <seg>component_instance</seg>
+        <seg>warning_activation</seg>
+      </bo>
+      <position x="3256.59375" y="258.0"/>
+      <size width="753.0364379882812" height="90.0"/>
+    </element>
+    <element uuid="292db0f7-6875-4315-8e97-c172528fe646" manual="true">
+      <element uuid="f7f89721-6214-456a-ac48-895501a5fe3b" manual="true" dockArea="left">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>feature_instance</seg>
+          <seg>warning</seg>
+        </bo>
+        <position y="38.0"/>
+      </element>
+      <element uuid="b019a9a1-9722-421e-97b3-75440b5e4928" manual="true">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>flow_specification_instance</seg>
+          <seg>f0</seg>
+        </bo>
+        <position x="198.87889099121094" y="70.0"/>
+      </element>
+      <bo>
+        <seg>org.osate.ge.diagrams.instance</seg>
+        <seg>component_instance</seg>
+        <seg>warning_alert</seg>
+      </bo>
+      <position x="4029.630126953125" y="258.0"/>
+      <size width="276.50518798828125" height="90.0"/>
+    </element>
+    <element uuid="ecd284a5-7736-49fd-9d73-41c69ae4d026" manual="true">
+      <element uuid="57065efc-c7e9-4622-97ff-351c1970b48f" manual="true" dockArea="right">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>feature_instance</seg>
+          <seg>speed</seg>
+        </bo>
+        <position x="194.59896087646484" y="38.0"/>
+      </element>
+      <element uuid="47997fcb-9de0-45be-9ae0-7b917960c0ef" manual="true">
+        <bo>
+          <seg>org.osate.ge.diagrams.instance</seg>
+          <seg>flow_specification_instance</seg>
+          <seg>f0</seg>
+        </bo>
+        <position x="64.27994537353516" y="70.0"/>
+      </element>
+      <bo>
+        <seg>org.osate.ge.diagrams.instance</seg>
+        <seg>component_instance</seg>
+        <seg>wheel_sensor</seg>
+      </bo>
+      <position x="889.9479217529297" y="258.0"/>
+      <size width="246.87890625" height="90.0"/>
+    </element>
+    <element uuid="8dc77a73-b1e2-47c6-825b-a7bc0162f9f7" manual="true">
+      <bo>
+        <seg>org.osate.ge.diagrams.instance</seg>
+        <seg>connection_reference</seg>
+        <seg>c000 : integration_generic_Instance.obstacle_camera.picture -> integration_generic_Instance.image_acquisition.picture</seg>
+      </bo>
+    </element>
+    <element uuid="48b47b21-a5e9-4072-ac95-3867387cb55e" manual="true">
+      <bo>
+        <seg>org.osate.ge.diagrams.instance</seg>
+        <seg>connection_reference</seg>
+        <seg>c010 : integration_generic_Instance.obstacle_radar.distance_estimate -> integration_generic_Instance.radar_acquisition.obstacle_distance</seg>
+      </bo>
+    </element>
+    <element uuid="cea699a6-411f-4270-bf4a-e18b6945416e" manual="true">
+      <bo>
+        <seg>org.osate.ge.diagrams.instance</seg>
+        <seg>connection_reference</seg>
+        <seg>c020 : integration_generic_Instance.wheel_sensor.speed -> integration_generic_Instance.speed_estimate.wheel_sensor</seg>
+      </bo>
+    </element>
+    <element uuid="6357dd04-9c36-46a3-8064-437cead58f5a" manual="true">
+      <bo>
+        <seg>org.osate.ge.diagrams.instance</seg>
+        <seg>connection_reference</seg>
+        <seg>c030 : integration_generic_Instance.laser_sensor.speed -> integration_generic_Instance.speed_estimate.laser_sensor</seg>
+      </bo>
+      <bendpoints>
+        <point x="1146.8267822265625" y="438.0"/>
+        <point x="1146.8267822265625" y="378.0"/>
+      </bendpoints>
+    </element>
+    <element uuid="46fff62d-7b3a-40c8-95a3-be77700b26f0" manual="true">
+      <bo>
+        <seg>org.osate.ge.diagrams.instance</seg>
+        <seg>connection_reference</seg>
+        <seg>c040 : integration_generic_Instance.gps1.position -> integration_generic_Instance.position_voter.position1</seg>
+      </bo>
+    </element>
+    <element uuid="1c827aea-a1b0-4a18-8799-247322b6afca" manual="true">
+      <bo>
+        <seg>org.osate.ge.diagrams.instance</seg>
+        <seg>connection_reference</seg>
+        <seg>c050 : integration_generic_Instance.gps2.position -> integration_generic_Instance.position_voter.position2</seg>
+      </bo>
+      <bendpoints>
+        <point x="1728.098876953125" y="680.0"/>
+        <point x="1728.098876953125" y="620.0"/>
+      </bendpoints>
+    </element>
+    <element uuid="cea62ab0-46e6-4c8a-9014-4e2457787efd" manual="true">
+      <bo>
+        <seg>org.osate.ge.diagrams.instance</seg>
+        <seg>connection_reference</seg>
+        <seg>c060 : integration_generic_Instance.image_acquisition.obstacle_detected -> integration_generic_Instance.obstacle_detection.camera</seg>
+      </bo>
+    </element>
+    <element uuid="11806b67-fd67-4655-9e9f-2ce8427c01d8" manual="true">
+      <bo>
+        <seg>org.osate.ge.diagrams.instance</seg>
+        <seg>connection_reference</seg>
+        <seg>c070 : integration_generic_Instance.radar_acquisition.obstacle_detected -> integration_generic_Instance.obstacle_detection.radar</seg>
+      </bo>
+      <bendpoints>
+        <point x="1146.8267822265625" y="218.0"/>
+        <point x="1146.8267822265625" y="158.0"/>
+      </bendpoints>
+    </element>
+    <element uuid="5652d140-7dbb-4ec3-94d4-0eaa460e39d1" manual="true">
+      <bo>
+        <seg>org.osate.ge.diagrams.instance</seg>
+        <seg>connection_reference</seg>
+        <seg>c080 : integration_generic_Instance.obstacle_detection.obstacle_detected -> integration_generic_Instance.obstacle_distance_evaluation.obstacle_detected</seg>
+      </bo>
+      <bendpoints>
+        <point x="1748.098876953125" y="108.0"/>
+        <point x="1748.098876953125" y="459.0"/>
+      </bendpoints>
+    </element>
+    <element uuid="4003c577-1a18-4a83-a41b-c649f9d60de8" manual="true">
+      <bo>
+        <seg>org.osate.ge.diagrams.instance</seg>
+        <seg>connection_reference</seg>
+        <seg>c090 : integration_generic_Instance.obstacle_distance_evaluation.obstacle_distance -> integration_generic_Instance.emergency_detection.obstacle_distance</seg>
+      </bo>
+      <bendpoints>
+        <point x="2470.243408203125" y="409.0"/>
+        <point x="2470.243408203125" y="378.0"/>
+      </bendpoints>
+    </element>
+    <element uuid="2962943d-1216-4956-b158-c19abe751256" manual="true">
+      <bo>
+        <seg>org.osate.ge.diagrams.instance</seg>
+        <seg>connection_reference</seg>
+        <seg>c100 : integration_generic_Instance.emergency_detection.emergency_detected -> integration_generic_Instance.warning_activation.emergency_detected</seg>
+      </bo>
+    </element>
+    <element uuid="9adbc611-cd40-4481-a31d-06adbd1bfc57" manual="true">
+      <bo>
+        <seg>org.osate.ge.diagrams.instance</seg>
+        <seg>connection_reference</seg>
+        <seg>c110 : integration_generic_Instance.warning_activation.activate_warning -> integration_generic_Instance.warning_alert.warning</seg>
+      </bo>
+    </element>
+    <element uuid="d99a39bf-592d-44e5-92c0-5931896e2692" manual="true">
+      <bo>
+        <seg>org.osate.ge.diagrams.instance</seg>
+        <seg>connection_reference</seg>
+        <seg>c120 : integration_generic_Instance.speed_estimate.speed -> integration_generic_Instance.speed_threshold_calculation.current_speed</seg>
+      </bo>
+      <bendpoints>
+        <point x="1738.098876953125" y="328.0"/>
+        <point x="1738.098876953125" y="701.0"/>
+      </bendpoints>
+    </element>
+    <element uuid="71aa5a6b-876b-4ea3-b88f-85ccb664eb23" manual="true">
+      <bo>
+        <seg>org.osate.ge.diagrams.instance</seg>
+        <seg>connection_reference</seg>
+        <seg>c130 : integration_generic_Instance.speed_estimate.speed -> integration_generic_Instance.speed_controller.current_speed</seg>
+      </bo>
+      <bendpoints>
+        <point x="1738.098876953125" y="328.0"/>
+        <point x="1738.098876953125" y="489.0"/>
+      </bendpoints>
+    </element>
+    <element uuid="3ebe8ebf-680c-40e4-976e-13fa7ea0b3e9" manual="true">
+      <bo>
+        <seg>org.osate.ge.diagrams.instance</seg>
+        <seg>connection_reference</seg>
+        <seg>c140 : integration_generic_Instance.speed_estimate.speed -> integration_generic_Instance.obstacle_distance_evaluation.current_speed</seg>
+      </bo>
+      <bendpoints>
+        <point x="1738.098876953125" y="328.0"/>
+        <point x="1738.098876953125" y="409.0"/>
+      </bendpoints>
+    </element>
+    <element uuid="803cf86c-8c5a-4f47-8390-e532ec6416e1" manual="true">
+      <bo>
+        <seg>org.osate.ge.diagrams.instance</seg>
+        <seg>connection_reference</seg>
+        <seg>c150 : integration_generic_Instance.speed_estimate.speed -> integration_generic_Instance.emergency_detection.current_speed</seg>
+      </bo>
+    </element>
+    <element uuid="80f6beed-d6bd-4087-b659-2432d937968f" manual="true">
+      <bo>
+        <seg>org.osate.ge.diagrams.instance</seg>
+        <seg>connection_reference</seg>
+        <seg>c160 : integration_generic_Instance.emergency_detection.emergency_detected -> integration_generic_Instance.speed_controller.emergency_detected</seg>
+      </bo>
+      <bendpoints>
+        <point x="3246.59375" y="328.0"/>
+        <point x="3246.59375" y="439.0"/>
+      </bendpoints>
+    </element>
+    <element uuid="1f5905c7-042b-442f-b69f-cb0a07541ee8" manual="true">
+      <bo>
+        <seg>org.osate.ge.diagrams.instance</seg>
+        <seg>connection_reference</seg>
+        <seg>c170 : integration_generic_Instance.speed_threshold_calculation.threshold -> integration_generic_Instance.speed_controller.threshold</seg>
+      </bo>
+      <bendpoints>
+        <point x="3246.59375" y="651.0"/>
+        <point x="3246.59375" y="589.0"/>
+      </bendpoints>
+    </element>
+    <element uuid="0a1f2259-c4d1-4f79-8748-50271e38fca0" manual="true">
+      <bo>
+        <seg>org.osate.ge.diagrams.instance</seg>
+        <seg>connection_reference</seg>
+        <seg>c180 : integration_generic_Instance.position_voter.position -> integration_generic_Instance.speed_controller.position</seg>
+      </bo>
+      <bendpoints>
+        <point x="3246.59375" y="570.0"/>
+        <point x="3246.59375" y="539.0"/>
+      </bendpoints>
+    </element>
+    <element uuid="9a1e074e-f701-491e-a75c-30b81f34d559" manual="true">
+      <bo>
+        <seg>org.osate.ge.diagrams.instance</seg>
+        <seg>connection_reference</seg>
+        <seg>c190 : integration_generic_Instance.position_voter.position -> integration_generic_Instance.speed_threshold_calculation.position</seg>
+      </bo>
+      <bendpoints>
+        <point x="2470.243408203125" y="570.0"/>
+        <point x="2470.243408203125" y="651.0"/>
+      </bendpoints>
+    </element>
+    <element uuid="1bfd15d2-3c2c-44e8-abc7-413b22b88605" manual="true">
+      <bo>
+        <seg>org.osate.ge.diagrams.instance</seg>
+        <seg>connection_reference</seg>
+        <seg>c200 : integration_generic_Instance.speed_controller.cmd -> integration_generic_Instance.brake.cmd</seg>
+      </bo>
+      <bendpoints>
+        <point x="4019.630126953125" y="489.0"/>
+        <point x="4019.630126953125" y="599.0"/>
+      </bendpoints>
+    </element>
+    <element uuid="19bfcbc8-0c57-4885-aa2f-4ee3c0b4563f" manual="true">
+      <bo>
+        <seg>org.osate.ge.diagrams.instance</seg>
+        <seg>connection_reference</seg>
+        <seg>c210 : integration_generic_Instance.speed_controller.cmd -> integration_generic_Instance.acceleration.cmd</seg>
+      </bo>
+    </element>
+    <bo>
+      <seg>org.osate.ge.diagrams.instance</seg>
+      <seg>system_instance</seg>
+      <seg>/speed-regulation/model/instances/integration_integration_generic_instance.aaxl2</seg>
+    </bo>
+    <position/>
+    <size width="4318.13525390625" height="733.0"/>
+  </element>
+  <config type="structure" connectionPrimaryLabelsVisible="false">
+    <enabledAadlProperties/>
+    <context>
+      <seg>org.osate.ge.diagrams.instance</seg>
+      <seg>system_instance</seg>
+      <seg>/speed-regulation/model/instances/integration_integration_generic_instance.aaxl2</seg>
+    </context>
+  </config>
+</diagram:Diagram>
